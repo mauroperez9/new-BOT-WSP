@@ -1,0 +1,26 @@
+{
+  "appId": "com.manolito.iniciador",
+  "productName": "Iniciador Bot",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "src/**/*",
+    "index.js",
+    "package.json"
+  ],
+  "win": {
+    "target": "portable",
+    "icon": "src/ui/assets/icon.png"
+  },
+  "portable": {
+    "artifactName": "iniciadorbot-portable.exe"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Iniciador Bot"
+  }
+} 

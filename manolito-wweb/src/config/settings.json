@@ -1,0 +1,57 @@
+{
+  "bot": {
+    "name": "Manolito Bot",
+    "version": "1.0.0",
+    "description": "Bot de WhatsApp para el Centro de Estudiantes FAD",
+    "author": "Centro de Estudiantes FAD"
+  },
+  "whatsapp": {
+    "authStrategy": "LocalAuth",
+    "puppeteer": {
+      "headless": true,
+      "args": [
+        "--no-sandbox",
+        "--disable-setuid-sandbox",
+        "--disable-dev-shm-usage",
+        "--disable-accelerated-2d-canvas",
+        "--no-first-run",
+        "--no-zygote",
+        "--disable-gpu"
+      ]
+    }
+  },
+  "ui": {
+    "window": {
+      "width": 1000,
+      "height": 800,
+      "title": "🤖 Manolito Bot - WhatsApp",
+      "resizable": true,
+      "autoHideMenuBar": true
+    },
+    "theme": {
+      "primary": "#667eea",
+      "secondary": "#764ba2",
+      "success": "#28a745",
+      "warning": "#ffc107",
+      "error": "#dc3545"
+    }
+  },
+  "logging": {
+    "level": "info",
+    "file": "logs/bot.log",
+    "maxSize": "10m",
+    "maxFiles": 5
+  },
+  "features": {
+    "antiSpam": {
+      "enabled": true,
+      "rapidInterval": 3000,
+      "maxRapidMessages": 2
+    },
+    "autoRestart": {
+      "enabled": true,
+      "maxRetries": 3,
+      "retryDelay": 5000
+    }
+  }
+} 

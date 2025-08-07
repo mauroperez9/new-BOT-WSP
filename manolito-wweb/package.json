@@ -1,0 +1,50 @@
+{
+  "name": "manolito-wweb",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp con menú interactivo",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/core/bot.js",
+    "electron": "electron .",
+    "electron-enhanced": "electron electron-main-enhanced.js",
+    "electron-simple": "electron electron-main-simple.js",
+    "build": "pkg . --targets node18-win-x64 --output manolito-bot.exe",
+    "build-electron": "electron-builder",
+    "build-enhanced": "electron-builder --config electron-builder-enhanced.json",
+    "build-simple": "electron-builder --config electron-builder-simple.json",
+    "build-pkg": "pkg index.js --targets node18-win-x64 --output dist/ManolitoBot.exe --assets src/**/*",
+    "build-iniciador": "pkg --config pkg-config-iniciador.json",
+    "build-iniciador-debug": "pkg index.js --targets node18-win-x64 --output dist/iniciadorbot-debug.exe --assets src/**/* --public --debug",
+    "build-iniciador-electron": "electron-builder --config electron-builder-iniciador.json",
+    "build-pkg-debug": "pkg --config pkg-config-optimized.json --debug",
+    "dev": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.31.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "pkg": "^5.8.1"
+  },
+  "build": {
+    "appId": "com.manolito.bot",
+    "productName": "Manolito Bot",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

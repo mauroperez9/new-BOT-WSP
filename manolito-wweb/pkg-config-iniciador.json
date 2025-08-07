@@ -1,0 +1,31 @@
+{
+  "scripts": [
+    "index.js"
+  ],
+  "assets": [
+    "src/**/*",
+    "node_modules/**/*"
+  ],
+  "targets": [
+    "node18-win-x64"
+  ],
+  "outputPath": "dist/iniciadorbot.exe",
+  "options": {
+    "public": true,
+    "debug": false,
+    "compress": "GZip"
+  },
+  "pkg": {
+    "scripts": [
+      "index.js"
+    ],
+    "assets": [
+      "src/**/*",
+      "node_modules/**/*"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": "dist/iniciadorbot.exe"
+  }
+} 

@@ -1,0 +1,17 @@
+{
+  "scripts": [
+    "src/core/bot.js"
+  ],
+  "assets": [
+    "src/**/*"
+  ],
+  "targets": [
+    "node18-win-x64"
+  ],
+  "outputPath": "dist/ManolitoBot.exe",
+  "options": {
+    "public": true,
+    "debug": false,
+    "compress": "GZip"
+  }
+} 

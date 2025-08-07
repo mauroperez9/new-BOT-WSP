@@ -1,0 +1,159 @@
+{
+  "root": {
+    "text": "👋 ¡Hola! Soy *Eva* del Centro de Estudiantes FAD.\nElegí una opción:\n1. 📚 Trámites y consultas\n2. 📄 Sobre el Centro (quiénes somos)\n3. 💼 Gestiones estudiantiles\n4. ☎️ Contactos\n0. Salir",
+    "options": {
+      "1": "tramites",
+      "2": "centro",
+      "3": "gestiones",
+      "4": "contactos",
+      "0": "root"
+    }
+  },
+
+ 
+  "tramites": {
+    "text": "📚 *Trámites y consultas*\n1. Asesoría estudiantil\n2. TRACES / SAPOE\n3. Calendario académico 25‑26\n4. Horarios 1º cuatr. 2025\n5. Guaraní FAD\n6. Medio boleto\n7. Preguntas frecuentes\n8. Nº de legajo\n9. Violencia de género y salud mental\n0. Menú principal",
+    "options": {
+      "1": "asesoria",
+      "2": "traces",
+      "3": "calendario",
+      "4": "horarios_cuatri",
+      "5": "guarani",
+      "6": "medio_boleto",
+      "7": "faq",
+      "8": "legajo",
+      "9": "genero_salud",
+      "0": "root"
+    }
+  },
+  "asesoria": {
+    "text": "🏢 Asesoría estudiantil\nUbicación: PB Ala Norte – Edif. Gobierno\nHorario: L‑V 9‑13 h\nServicios:\n• Medio boleto y libreta universitaria\n• Becas universitarias / nacionales\n• Discapacidad, derivaciones SAPOE‑Traces\n• Difusión convocatorias, gestión becas FAD\n• Emisión programas curriculares\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "traces": {
+    "text": "🔗 TRACES / SAPOE\nTRACES: https://fad.uncuyo.edu.ar/traces  ✉️ tracesfad@gmail.com\nSAPOE: https://fad.uncuyo.edu.ar/sapoe\nFormulario: https://docs.google.com/... (ver PDF)\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "calendario": {
+    "text": "📅 Calendario Académico 2025‑2026\n https://drive.google.com/drive/folders/1TvhxKvIzXV3hHjYvpsNpIE03i1BrMHKs \n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "horarios_cuatri": {
+    "text": "⏰ Horarios 1º cuatr. 2025\n Horarios generales:  https://drive.google.com/drive/folders/11adzN4EWgNDbFUcXvaCk1zlfj-ha1bpt?usp=sharing \n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "guarani": {
+    "text": "🖥️ Guaraní FAD\nAutogestión: https://guarani.fad.uncu.edu.ar/autogestion/acceso\nPlanes de estudio / certificados / inscripciones / exámenes → ver PDF\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "medio_boleto": {
+    "text": "🚍 Medio boleto transporte\nTutorial: https://instagram.com/p/DHWrTFsJ6u0\nFormulario: https://docs.google.com/forms/d/e/1FAIpQLSeDXfZMYlGgsqnJzQjbjifLrZyUTDM9FemjAe3gpTXxuTbQ-A/viewform\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "faq": {
+    "text": "❓ Preguntas frecuentes FAD\nhttps://fad.uncuyo.edu.ar/faq\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "legajo": {
+    "text": "🔎 Como encontrar el número de legajo: \n https://guarani.fad.uncu.edu.ar/autogestion/inscripciones \n Entrar al menú de opciones del Siu Guaraní y seleccionar el botón de \"Mis inscripciones\" \n  En el historial de inscripciones, ir hacia la sección de \"Comprobantes\" y apretar el botón de \" Generar \". Puede ser de cualquier materia. \n En el comprobante, entre todos los datos personales aparece el legajo.",
+    "options": { "0": "root" }
+  },
+  "genero_salud": {
+    "text": "🆘 Violencia de género / salud mental\nProtocolo UNCUYO: https://www.uncuyo.edu.ar/vinculacion/la-uncuyo-cuenta-con-un-protocolo-para-intervenir-en-casos-de-violencia-de-genero . \nÁrea Bienestar y Género FAD: https://fad.uncuyo.edu.ar/area-de-bienestar-derechos-humanos-y-generos \n0. Menú principal",
+    "options": { "0": "root" }
+  },
+
+  
+  "centro": {
+    "text": "📄 *Centro de Estudiantes*\n1. Quiénes somos\n2. Qué hicimos\n3. Actividades / eventos\n4. Contactos del centro\n0. Menú principal",
+    "options": {
+      "1": "quienes",
+      "2": "que_hicimos",
+      "3": "actividades",
+      "4": "contacto_centro",
+      "0": "root"
+    }
+  },
+  "quienes": {
+    "text": "✊ Quiénes somos\nhttps://instagram.com/p/DA1vtvAJlA-\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "que_hicimos": {
+    "text": "📌 Lo que hicimos\nhttps://instagram.com/p/C6z_UMyuR4H\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "actividades": {
+    "text": "🎉 Actividades y eventos\nhttps://linktr.ee/AGRUPARTE\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "contacto_centro": {
+    "text": "☎️ Contactos del Centro\nPresidenta: Laupi Maga 261‑249‑7380\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+
+ 
+  "gestiones": {
+    "text": "💼 *Gestiones estudiantiles*\n1. Becas CEFADi\n2. Becas FAD\n3. Extensión de condicionalidad\n4. Agrutarjeta\n5. Linktree del Centro\n6. Fotocopiadora\n7. Buffets\n0. Menú principal",
+    "options": {
+      "1": "becas_cefadi",
+      "2": "becas_fad",
+      "3": "condicionalidad",
+      "4": "agrutarjeta",
+      "5": "linktree",
+      "6": "fotocopiadora",
+      "7": "buffets",
+      "0": "root"
+    }
+  },
+  "becas_cefadi": {
+    "text": "💰 Becas CEFADi\n• Desayuno: café + tortita/día\n• Fotocopias: 60 copias/mes\n• Prestación de servicios\nMás info: https://instagram.com/p/DHd0B0COuK9\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "becas_fad": {
+    "text": "💰 Becas FAD\n• Transporte urbano / media distancia\n• Becas de materiales\nConsulta períodos de inscripción en Asesoría Estudiantil.\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "condicionalidad": {
+    "text": "📄 Extensión de condicionalidad\nTutorial: https://instagram.com/p/DJ17LYDufI3\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "agrutarjeta": {
+    "text": "💳 Agrutarjeta\nhttps://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDAwOTg5MzU3MzAwMTEw?story_media_id=3202848548691656931&igsh=MWt5Z2libjQ3YWtvdg==\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "linktree": {
+    "text": "🌐 Linktree Centro Estudiantes\nhttps://linktr.ee/AGRUPARTE\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "fotocopiadora": {
+    "text": "📑 Fotocopiadora\nHorario: 9:00‑19:00\nMail: fotocopiadorafad@gmail.com\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "buffets": {
+    "text": "🍽️ Buffets\nGalpones: 9‑19 h\nTeatro: 8‑20 h (cocina 12:30‑14:00)\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+
+ 
+  "contactos": {
+    "text": "☎️ *Contactos*\n1. Mesa de entrada\n2. Dep. Clases y Exámenes\n3. Carreras\n0. Menú principal",
+    "options": {
+      "1": "mesa",
+      "2": "cye",
+      "3": "carreras",
+      "0": "root"
+    }
+  },
+  "mesa": {
+    "text": "📥 Mesa de entrada\nMail: tramiteselectronicos@fad.uncu.edu.ar\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "cye": {
+    "text": "📑 Clases y Exámenes\nUbicación: PB Ala Norte – Edif. Gobierno\nHorario: 9‑12 y 16‑18 h\nTel: 449‑4060\nMail: cyefad@gmail.com\n0. Menú principal",
+    "options": { "0": "root" }
+  },
+  "carreras": {
+    "text": "🎓 Contactos por carrera\n• Diseño: disenofad@uncu.edu.ar\n• Visuales: visuales@fad.uncu.edu.ar\n• Cerámica: ceramica@fad.uncu.edu.ar\n• Música: musica@fad.uncu.edu.ar\n• Espectáculo: espectaculofad@gmai.com\n0. Menú principal",
+    "options": { "0": "root" }
+  }
+}

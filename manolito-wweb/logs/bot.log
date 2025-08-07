@@ -1,0 +1,98 @@
+[2025-08-07T18:17:47.628Z] [INFO] Estado del bot: iniciando
+[2025-08-07T18:17:47.634Z] [INFO] Estado del bot: conectando
+[2025-08-07T18:17:47.635Z] [INFO] Inicializando bot de WhatsApp
+[2025-08-07T18:17:52.739Z] [INFO] Estado del bot: reiniciando
+[2025-08-07T18:17:52.740Z] [INFO] Reiniciando sesión de WhatsApp
+[2025-08-07T18:17:53.136Z] [INFO] Estado del bot: conectando
+[2025-08-07T18:17:53.136Z] [SUCCESS] Cliente reinicializado, espere el nuevo QR
+[2025-08-07T18:17:59.556Z] [INFO] Estado del bot: esperando qr
+[2025-08-07T18:17:59.606Z] [INFO] Código QR generado
+[2025-08-07T18:30:30.921Z] [INFO] Estado del bot: iniciando
+[2025-08-07T18:30:30.923Z] [INFO] Estado del bot: conectando
+[2025-08-07T18:30:30.924Z] [INFO] Inicializando bot de WhatsApp
+[2025-08-07T18:30:37.760Z] [INFO] Estado del bot: esperando qr
+[2025-08-07T18:30:37.807Z] [INFO] Código QR generado
+[2025-08-07T18:31:09.499Z] [INFO] Estado del bot: iniciando
+[2025-08-07T18:31:09.500Z] [INFO] Estado del bot: conectando
+[2025-08-07T18:31:09.501Z] [INFO] Inicializando bot de WhatsApp
+[2025-08-07T18:31:15.509Z] [INFO] Estado del bot: esperando qr
+[2025-08-07T18:31:15.560Z] [INFO] Código QR generado
+[2025-08-07T18:39:04.755Z] [INFO] Estado del bot: iniciando
+[2025-08-07T18:39:04.757Z] [INFO] Estado del bot: conectando
+[2025-08-07T18:39:04.757Z] [INFO] Inicializando bot de WhatsApp
+[2025-08-07T18:39:10.915Z] [INFO] Estado del bot: esperando qr
+[2025-08-07T18:39:11.001Z] [INFO] Código QR generado
+[2025-08-07T19:03:32.182Z] [INFO] Estado del bot: iniciando
+[2025-08-07T19:03:32.184Z] [INFO] Estado del bot: conectando
+[2025-08-07T19:03:32.184Z] [INFO] Inicializando bot de WhatsApp
+[2025-08-07T19:03:38.466Z] [INFO] Estado del bot: esperando qr
+[2025-08-07T19:03:38.548Z] [INFO] Código QR generado
+[2025-08-07T19:04:38.341Z] [INFO] Estado del bot: esperando qr
+[2025-08-07T19:04:38.407Z] [INFO] Código QR generado
+[2025-08-07T19:04:58.352Z] [INFO] Estado del bot: esperando qr
+[2025-08-07T19:04:58.408Z] [INFO] Código QR generado
+[2025-08-07T19:05:21.337Z] [INFO] Estado del bot: conectando
+[2025-08-07T19:05:21.339Z] [SUCCESS] Autenticación exitosa
+[2025-08-07T19:05:22.055Z] [INFO] Estado del bot: conectado
+[2025-08-07T19:05:22.059Z] [SUCCESS] Bot iniciado correctamente
+[2025-08-07T19:06:40.326Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: h...
+[2025-08-07T19:06:40.941Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 👋 ¡Hola! Soy *Eva* del Centro de Estudiantes FAD....
+[2025-08-07T19:06:43.009Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 1...
+[2025-08-07T19:06:43.334Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 📚 *Trámites y consultas*
+1. Asesoría estudiantil
+...
+[2025-08-07T19:06:44.301Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 2...
+[2025-08-07T19:06:48.272Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 🔗 TRACES / SAPOE
+TRACES: https://fad.uncuyo.edu.a...
+[2025-08-07T19:06:48.277Z] [WARNING] Spam detectado de 5492617046962@c.us
+[2025-08-07T19:14:28.469Z] [INFO] Estado del bot: iniciando
+[2025-08-07T19:14:28.471Z] [INFO] Estado del bot: conectando
+[2025-08-07T19:14:28.472Z] [INFO] Inicializando bot de WhatsApp
+[2025-08-07T19:14:35.305Z] [INFO] Estado del bot: conectando
+[2025-08-07T19:14:35.307Z] [SUCCESS] Autenticación exitosa
+[2025-08-07T19:14:35.513Z] [INFO] Estado del bot: conectado
+[2025-08-07T19:14:35.514Z] [SUCCESS] Bot iniciado correctamente
+[2025-08-07T19:14:54.962Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: gol...
+[2025-08-07T19:14:55.278Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 👋 ¡Hola! Soy *Eva* del Centro de Estudiantes FAD....
+[2025-08-07T19:14:56.959Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 1...
+[2025-08-07T19:14:57.200Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 📚 *Trámites y consultas*
+1. Asesoría estudiantil
+...
+[2025-08-07T19:14:58.271Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 2...
+[2025-08-07T19:14:59.190Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 🔗 TRACES / SAPOE
+TRACES: https://fad.uncuyo.edu.a...
+[2025-08-07T19:15:01.588Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 0...
+[2025-08-07T19:15:01.869Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 👋 ¡Hola! Soy *Eva* del Centro de Estudiantes FAD....
+[2025-08-07T19:15:05.605Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 3...
+[2025-08-07T19:15:05.768Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 3...
+[2025-08-07T19:15:06.110Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 💼 *Gestiones estudiantiles*
+1. Becas CEFADi
+2. Be...
+[2025-08-07T19:15:09.504Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 3...
+[2025-08-07T19:15:10.129Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 2323...
+[2025-08-07T19:15:10.287Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 2...
+[2025-08-07T19:15:13.481Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 📄 Extensión de condicionalidad
+Tutorial: https://...
+[2025-08-07T19:15:16.085Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 📄 Extensión de condicionalidad
+Tutorial: https://...
+[2025-08-07T19:15:16.506Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 0...
+[2025-08-07T19:15:16.527Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 👋 ¡Hola! Soy *Eva* del Centro de Estudiantes FAD....
+[2025-08-07T19:15:17.652Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 📄 Extensión de condicionalidad
+Tutorial: https://...
+[2025-08-07T19:15:17.769Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 📄 Extensión de condicionalidad
+Tutorial: https://...
+[2025-08-07T19:15:18.352Z] [DEBUG] Mensaje recibido de 5492617046962@c.us: 0...
+[2025-08-07T19:15:18.369Z] [DEBUG] Mensaje enviado a 5492617046962@c.us: 👋 ¡Hola! Soy *Eva* del Centro de Estudiantes FAD....
+[2025-08-07T22:53:26.099Z] [INFO] Estado del bot: iniciando
+[2025-08-07T22:53:26.101Z] [INFO] Estado del bot: conectando
+[2025-08-07T22:53:26.101Z] [INFO] Inicializando bot de WhatsApp
+[2025-08-07T22:53:33.576Z] [INFO] Estado del bot: conectando
+[2025-08-07T22:53:33.578Z] [SUCCESS] Autenticación exitosa
+[2025-08-07T22:53:33.686Z] [INFO] Estado del bot: conectado
+[2025-08-07T22:53:33.688Z] [SUCCESS] Bot iniciado correctamente
+[2025-08-07T22:53:45.411Z] [INFO] Estado del bot: reiniciando
+[2025-08-07T22:53:45.412Z] [INFO] Reiniciando sesión de WhatsApp
+[2025-08-07T22:53:45.591Z] [INFO] Estado del bot: conectando
+[2025-08-07T22:53:45.592Z] [SUCCESS] Cliente reinicializado, espere el nuevo QR
+[2025-08-07T22:53:51.650Z] [INFO] Estado del bot: esperando qr
+[2025-08-07T22:53:51.738Z] [INFO] Código QR generado
